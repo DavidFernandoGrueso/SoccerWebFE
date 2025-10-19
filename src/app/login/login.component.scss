@@ -1,0 +1,24 @@
+@import "~bootstrap/dist/css/bootstrap.min.css";
+
+
+#login {
+  margin-top: 100px;
+}
+
+#login .container #login-row #login-column #login-box {
+  margin-top: 20px;
+  max-width: 600px;
+  height: auto;
+  border: 1px solid #9C9C9C;
+  background-color: #EAEAEA;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+#login .container #login-row #login-column #login-box .form {
+  padding: 20px;
+}
+
+#login .text-info {
+  font-weight: bold;
+}

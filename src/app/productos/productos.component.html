@@ -1,0 +1,5 @@
+<ul>
+  <li *ngFor="let p of productos">
+    {{ p.nombre }} - {{ p.precio | currency:'COP' }}
+  </li>
+</ul>

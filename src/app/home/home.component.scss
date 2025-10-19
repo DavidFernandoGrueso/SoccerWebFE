@@ -1,0 +1,80 @@
+.emoji {
+  font-family: 'Segoe UI Emoji', 'Noto Color Emoji', 'Apple Color Emoji', sans-serif;
+  font-size: 1.5rem;
+}
+
+
+img.logoUEFA {
+  filter: drop-shadow(2px 2px 0 black)
+          drop-shadow(-2px -2px 0 rgb(241, 4, 4))
+          drop-shadow(-2px 2px 0 rgb(8, 8, 8))
+          drop-shadow(2px -2px 0 rgb(15, 15, 15));
+}
+
+img.logo {
+  filter: drop-shadow(2px 2px 0 rgb(238, 234, 234))
+          drop-shadow(-3px -2px 0 rgb(252, 250, 250))
+          drop-shadow(-1px 2px 0 rgb(250, 253, 253))
+          drop-shadow(2px -2px 0 rgb(250, 251, 252));
+}
+
+
+
+h1{
+    text-align: center; 
+   
+}
+
+h3{
+    text-align: center;
+    margin-top: 10px;
+    color: black;
+ }
+
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background:  #25ac52;
+  background-image: url('/assets/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.ligas-title {
+    margin-left: 550px;
+  }
+  
+  .ligas-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    padding: 2rem;
+  }
+
+  .ligas-container {
+    align-items: stretch;
+  }
+  
+  .america, .europa {
+    margin-left: 50px;
+    width: 45%; // opcional, para que no ocupen todo el ancho
+    flex: 1;
+  }
+  
+  .divider {
+    width: 2px;
+    background-color: #000; // puedes usar #ccc si quieres que sea más sutil
+    height: auto;
+  }
+
+  .logo,
+.logoUEFA {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}

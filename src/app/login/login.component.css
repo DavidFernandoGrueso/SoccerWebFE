@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #17a2b8;
+  height: 100vh;
+  margin-right: 150px;
+}
+#login .container #login-row #login-column #login-box {
+  margin-top: 120px;
+  max-width: 600px;
+  height: 320px;
+  border: 1px solid #9C9C9C;
+  background-color: #EAEAEA;
+}
+#login .container #login-row #login-column #login-box #login-form {
+  padding: 20px;
+}
+#login .container #login-row #login-column #login-box #login-form #register-link {
+  margin-top: -85px;
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+#login {
+  height: 100vh; /* altura de toda la ventana */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/assets/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-color: #abb4b6;
+
+}

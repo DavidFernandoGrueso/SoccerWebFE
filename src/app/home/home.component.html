@@ -1,0 +1,34 @@
+<div class="home-container">
+<H1>⚽SOCCER WEB🥅</H1>
+
+<h2 class="ligas-title">🏟️Ligas disponibles🏟️</h2>
+
+<h3 class="ligas-title">------Selecciona una opción-----</h3>
+
+<div class="ligas-container">
+  <!----LIGAS DE AMERICA-->
+  <div class="america">
+    <img src="assets/Conmebol.png" alt="Logo Conmebol" class="logo">
+    <h3><strong> América</strong>🌎</h3>
+    <ul>
+      <li *ngFor="let liga of LigasAmerica" (click)="navegarALiga(liga.codigo)" style="cursor:pointer;">
+        <img [src]="'https://flagcdn.com/w40/' + liga.codigo + '.png'" width="24" alt="{{liga.nombre}} bandera">
+        {{ liga.nombre }}
+      </li>
+    </ul> 
+  </div>
+
+  <div class="divider"></div>
+
+  <!----LIGAS DE EUROPA-->
+  <div class="europa">
+    <img src="assets/uefa.png" alt="Logo UEFA" class="logoUEFA">
+    <h3>Europa🌍</h3>
+    <ul>
+      <li *ngFor="let liga of LigasEuropa" (click)="navegarEU(liga.code)" style="cursor:pointer;">
+        <img [src]="'https://flagcdn.com/w40/' + liga.code + '.png'" width="24" alt="{{liga.name}} bandera">
+        {{ liga.name }}</li>
+    </ul>
+  </div>
+</div>
+</div>
